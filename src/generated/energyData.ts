@@ -11,11 +11,11 @@
  */
 export const energyData = {
   /** ISO date the data was last fetched, or null for the seeded values */
-  updatedAt: "2026-11-01" as string | null,
+  updatedAt: "2026-12-01" as string | null,
   /** True when generated against the live SSB/NVE APIs */
   verified: true,
   /** Last 12 months with complete statistics */
-  referenceYear: "siste 12 md. til 2026M09",
+  referenceYear: "siste 12 md. til 2026M10",
   electricity: {
     /** Total electricity production @unit TWh/year (SSB elektrisitetsbalansen) */
     productionTwh: 152,
