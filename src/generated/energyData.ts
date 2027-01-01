@@ -11,20 +11,20 @@
  */
 export const energyData = {
   /** ISO date the data was last fetched, or null for the seeded values */
-  updatedAt: "2026-12-01" as string | null,
+  updatedAt: "2027-01-01" as string | null,
   /** True when generated against the live SSB/NVE APIs */
-  verified: true,
+  verified: false,
   /** Last 12 months with complete statistics */
-  referenceYear: "siste 12 md. til 2026M10",
+  referenceYear: "siste 12 md. til 2026M11",
   electricity: {
     /** Total electricity production @unit TWh/year (SSB elektrisitetsbalansen) */
-    productionTwh: 152,
+    productionTwh: 151,
     /** Gross domestic consumption @unit TWh/year */
-    consumptionTwh: 143,
+    consumptionTwh: 144,
     /** Physical export @unit TWh/year */
-    exportTwh: 26,
+    exportTwh: 25,
     /** Physical import @unit TWh/year */
-    importTwh: 17,
+    importTwh: 18,
     /** Wind power production @unit TWh/year */
     windProductionTwh: 15,
     /** Electricity used by oil and gas extraction @unit TWh/year */
@@ -32,12 +32,12 @@ export const energyData = {
   },
   trade: {
     /** Calendar year the trade values cover */
-    year: "2025",
+    year: "2024",
     /** Export value of electricity @unit billion NOK/year (SSB utenrikshandel) */
-    exportValueBnNok: 26.6,
+    exportValueBnNok: 15,
     /** Import value of electricity @unit billion NOK/year */
-    importValueBnNok: 5.1,
+    importValueBnNok: 6,
     /** Export value of crude oil + natural gas @unit billion NOK/year */
-    petroleumExportValueBnNok: 1028.3,
+    petroleumExportValueBnNok: 1050,
   },
 };
